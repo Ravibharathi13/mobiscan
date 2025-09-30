@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mobiscan</string>
+    <string name="notif_channel_name">Mobiscan Recovery</string>
+    <string name="notif_channel_desc">Background tracking &amp; recovery</string>
+
+    <!-- Missing string that caused the error -->
+    <string name="device_admin_desc">
+        Allows Mobiscan to manage device security settings for recovery features.
+    </string>
+</resources>

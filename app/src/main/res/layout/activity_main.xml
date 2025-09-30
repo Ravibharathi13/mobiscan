@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mobile Recovery System"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="15dp" />
+
+        <!-- 👋 Welcome Text -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome 👋"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"
+            android:textColor="@color/black"/>
+
+        <!-- Display Username -->
+        <TextView
+            android:id="@+id/tvUsername"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Username: Guest"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Display Alternate Number -->
+        <TextView
+            android:id="@+id/tvCurrentNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alternate Number: Not set"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- ✅ Recovery Service Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recovery Service: Unknown"
+            android:textSize="16sp"
+            android:textColor="@android:color/holo_green_dark"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Start Recovery Button -->
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="▶ Start Recovery"
+            android:backgroundTint="#03DAC5"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Stop Recovery Button -->
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="■ Stop Recovery"
+            android:backgroundTint="@color/red"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Trigger Commands Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trigger Commands:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Neat Commands List -->
+        <TextView
+            android:id="@+id/tvCommands"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• MOBI START - Begin recovery\n\n• MOBI LOCATION - Get device location\n\n• MOBI STOP - Stop recovery\n\n• MOBI LOCK - Lock the device\n\n• MOBI ALARM - On the alarm\n\n• MOBI ERASE - Wipe mobile data"
+            android:textSize="14sp"
+            android:lineSpacingExtra="1dp"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Change Number Button -->
+        <Button
+            android:id="@+id/btnChangeNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Change Number"
+            android:backgroundTint="#03DAC5"
+            android:textColor="@android:color/white"/>
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:backgroundTint="@color/red"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Hidden Layout for Updating Number -->
+        <LinearLayout
+            android:id="@+id/layoutChangeNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            android:layout_marginTop="15dp">
+
+            <EditText
+                android:id="@+id/etNewNumber"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Enter new number"
+                android:inputType="phone"
+                android:padding="12dp"
+                android:minWidth="200dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/edittext_bg"/>
+
+            <Button
+                android:id="@+id/btnSaveNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Save"
+                android:backgroundTint="#03DAC5"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

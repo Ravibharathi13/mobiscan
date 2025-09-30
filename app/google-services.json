@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "197000751220",
+    "project_id": "mobiscantracker",
+    "storage_bucket": "mobiscantracker.firebasestorage.app"
+
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197000751220:android:4a4725b96c03ffbb478921",
+        "android_client_info": {
+          "package_name": "com.example.mobiscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJigOA285MXxVKGwHCTT0Y51uKoFn-_BM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

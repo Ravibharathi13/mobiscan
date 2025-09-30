@@ -1,0 +1,23 @@
+<resources>
+    <color name="light_grey">#D3D3D3</color>   <!-- Light Grey -->
+    <color name="dark_grey">#A9A9A9</color>    <!-- Dark Grey -->
+    <color name="dim_grey">#696969</color>     <!-- Dim Grey -->
+    <color name="slate_grey">#708090</color>   <!-- Slate Grey -->
+    <color name="blue_grey">#607D8B</color>    <!-- Blue Grey (Material Color) -->
+    <color name="charcoal">#36454F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="teal_200">#03DAC5</color>
+    <!-- You can also add your other colors here for better organization -->
+    <color name="purple_gradient">#FF667eea</color>
+    <color name="blue_accent">#FF3B82F6</color>
+    <color name="dark_text">#FF1E293B</color>
+    <color name="gray_text">#FF64748B</color>
+    <color name="light_background">#FFF8FAFC</color>
+    <color name="green_button">#FF10B981</color>
+    <color name="red_button">#FFEF4444</color>
+    <color name="purple_button">#FF8B5CF6</color>
+    <color name="blue_background">#FFF0F9FF</color>
+    <color name="black">#000000</color>
+
+    <color name="red">#FF0000</color>
+</resources>
